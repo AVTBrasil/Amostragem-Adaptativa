@@ -1,0 +1,33 @@
+{
+  "mt_bench": {
+    "n_pares": 200,
+    "concordancia_humanos": 0.555,
+    "concordancia_turno_1": 0.5054945054945055,
+    "concordancia_turno_2": 0.5963302752293578,
+    "consistencia_troca_de_ordem": 0.355,
+    "taxa_escolha_primeira_posicao": 0.3325
+  },
+  "gsm8k": {
+    "n_por_classe": 100,
+    "score_medio_corretas": 0.11709351093937542,
+    "score_medio_incorretas": 0.0005193020176642058,
+    "por_limiar": {
+      "0.3": {
+        "aprova_corretas": 0.13,
+        "rejeita_incorretas": 1.0
+      },
+      "0.5": {
+        "aprova_corretas": 0.12,
+        "rejeita_incorretas": 1.0
+      },
+      "0.7": {
+        "aprova_corretas": 0.09,
+        "rejeita_incorretas": 1.0
+      },
+      "0.9": {
+        "aprova_corretas": 0.07,
+        "rejeita_incorretas": 1.0
+      }
+    }
+  }
+}

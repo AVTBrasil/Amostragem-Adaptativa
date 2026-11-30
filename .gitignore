@@ -1,0 +1,17 @@
+# Ambiente virtual e Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Sistema / IDE
+.DS_Store

@@ -1,6 +1,8 @@
-estratégia,acurácia,gerações (média)
-fixa 4,0.59,4.0
-fixa 8,0.66,8.0
-fixa 16,0.745,16.0
-adaptativa 0.95,0.745,11.105
-adaptativa 0.90,0.745,9.86
+estrategia,acuracia,geracoes_medias,paradas,paradas_incorretas,consultas_judge_medias
+fixa 4,0.59,4.0,0,0,0.0
+fixa 8,0.66,8.0,0,0,0.0
+fixa 16,0.745,16.0,0,0,0.0
+adaptativa 0.9,0.745,9.86,124,15,0.0
+adaptativa+judge 0.9,0.745,14.945,20,0,0.62
+adaptativa 0.95,0.745,11.105,113,13,0.0
+adaptativa+judge 0.95,0.745,15.115,19,0,0.565
