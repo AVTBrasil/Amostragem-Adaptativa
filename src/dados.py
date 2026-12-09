@@ -1,9 +1,11 @@
 import json
+import math
 from pathlib import Path
 import random
-from datasets import load_dataset
-from src.config import N_PROBLEMAS, ARQUIVO_PROBLEMAS, SEED
-# carregamento do gsm8k
+import re
+
+
+GABARITO_GSM8K = re.compile(r"[+-]?(?:[0-9]{1,3}(?:,[0-9]{3})+|[0-9]+)(?:\.[0-9]+)?")
 
 def ler_jsonl(caminho):
     registros = []
@@ -25,14 +27,28 @@ def gravar_jsonl(caminho, registros):
             f.write(json.dumps(r, ensure_ascii=False) + '\n')
 
 def carregar_gsm8k_test():
+    from datasets import load_dataset
+
     return load_dataset("openai/gsm8k", "main")["test"]
 
 def carregar_mt_bench():
+    from datasets import load_dataset
+
     return load_dataset("lmsys/mt_bench_human_judgments")
 
 def extrair_gabarito(answer):
-    texto = answer.split('#####')[-1].strip()
-    return float(texto.replace(',', ''))
+    if not isinstance(answer, str):
+        raise ValueError("A solução do GSM8K deve ser texto")
+    linhas = answer.strip().splitlines()
+    if not linhas or not linhas[-1].lstrip().startswith("####"):
+        raise ValueError("Delimitador #### ausente na última linha da solução GSM8K")
+    texto = linhas[-1].lstrip()[4:].strip()
+    if not GABARITO_GSM8K.fullmatch(texto):
+        raise ValueError(f"Gabarito GSM8K inválido após ####: {texto!r}")
+    valor = float(texto.replace(",", ""))
+    if not math.isfinite(valor):
+        raise ValueError("Gabarito GSM8K fora do intervalo numérico")
+    return valor
 
 def sortear_indices(tamanho, n, seed):
     rng = random.Random(seed)
@@ -49,6 +65,8 @@ def montar_problemas(split, indices):
     ]
 
 def carregar_problemas():
+    from src.config import ARQUIVO_PROBLEMAS, N_PROBLEMAS, SEED
+
     if ARQUIVO_PROBLEMAS.exists():
         return ler_jsonl(ARQUIVO_PROBLEMAS)
 

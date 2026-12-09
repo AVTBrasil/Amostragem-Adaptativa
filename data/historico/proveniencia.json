@@ -1,0 +1,20 @@
+{
+  "commit_auditado": "1f27b065962ab3f2505c182c46e910e2d3acc7e6",
+  "commit_manifesto_historico": "a812600b613d6c8b655665b4327e736ccff1736e",
+  "n_problemas": 200,
+  "n_geracoes_por_problema": 16,
+  "seed_configurada_preparacao_atual": 42,
+  "seed_sorteio_historico": null,
+  "seed_inferencia_historica": null,
+  "agrupamento_original_geracoes": null,
+  "sha256": {
+    "data/dados.json": "4879315300bcb42729cd94d2e0b7722df5dd1e131a5367b6584b07ad6949bb8d",
+    "data/julgamentos_judge.jsonl": "9a62ccb4a47cfde724f5a789bcb43697fdc7131e5e5e843c2c9d1f0ae24346ba",
+    "data/problems.jsonl": "8504f1f67b510ea0478107a29bb9f965e3ec2010fd4bf0210bd51722f8b00beb",
+    "data/respostas.jsonl": "1513c058e48ede962584a9733b4717a65dd65740e6b2fa0dd084f1073bf466fb",
+    "data/validacao_judge.json": "c31ca89c692ddd474d56b00ada4d7ce57a597ac66eb53f2804c1bdf4b845e074",
+    "resultados.csv": "c41bd8c7774f65e21b710ccb361d6612b41310b671af08caeb49a6442fbbba57",
+    "data/historico/dados.json": "1b0846cfe35c5abe6b590926f1e7ca4371551b2e5f28f9cffa29faee99091348",
+    "data/historico/problems.jsonl": "ab77c8a1872be5560e72271812e1c7dbd2ca1e59f078a41397c136a00ed5977a"
+  }
+}
