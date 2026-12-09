@@ -1,0 +1,269 @@
+{"indice":916,"posicao":9,"estado_p02":"ambiguo","estado":"resolvido","valor":12.875,"motivo":"notacao","linha":22,"evidencia":"$25.75 / 2"}
+{"indice":434,"posicao":7,"estado_p02":"sem_valor","estado":"resolvido","valor":0.0,"motivo":"zero","linha":19,"evidencia":"Não houve nenhuma compra"}
+{"indice":434,"posicao":11,"estado_p02":"sem_valor","estado":"resolvido","valor":0.0,"motivo":"conclusao","linha":25,"evidencia":"a resposta final é: 0"}
+{"indice":434,"posicao":12,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"multiplos_sem_preferencia","linha":39,"evidencia":"Portanto, resolvendo tudo juntos, ficamos com 3 pacotes de chips e 5 pacotes de chocolates."}
+{"indice":434,"posicao":15,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"truncado_ou_inacabado","linha":38,"evidencia":"Isso significa que ele ainda ter"}
+{"indice":414,"posicao":7,"estado_p02":"ambiguo","estado":"resolvido","valor":56.0,"motivo":"quantidade","linha":14,"evidencia":"blouses com desconto é **$56**"}
+{"indice":687,"posicao":2,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"recusa_ou_conclusao_sem_quantidade","linha":35,"evidencia":"Resposta final: Não há uma resposta única nesta situação. É necessário resolver o problema de forma precisa usando métodos matemáticos ou numéricos para obter a solução exata."}
+{"indice":687,"posicao":5,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"multiplos_sem_preferencia","linha":21,"evidencia":"Portanto, uma das idades é 3,5 anos e outra é 10,5 anos."}
+{"indice":608,"posicao":2,"estado_p02":"ambiguo","estado":"resolvido","valor":-6.7,"motivo":"quantidade","linha":36,"evidencia":"Ele ficará com $-6.70"}
+{"indice":608,"posicao":15,"estado_p02":"sem_valor","estado":"resolvido","valor":-2.5,"motivo":"equacao","linha":17,"evidencia":"Dinheiro restante = $50 - $52.50 = -$2.50"}
+{"indice":528,"posicao":2,"estado_p02":"ambiguo","estado":"resolvido","valor":156.0,"motivo":"equacao","linha":17,"evidencia":"= 156 itens"}
+{"indice":528,"posicao":5,"estado_p02":"ambiguo","estado":"resolvido","valor":120.0,"motivo":"equacao","linha":15,"evidencia":"= 120 itens em total"}
+{"indice":528,"posicao":8,"estado_p02":"ambiguo","estado":"resolvido","valor":92.0,"motivo":"equacao","linha":16,"evidencia":"= 92 itens"}
+{"indice":1010,"posicao":10,"estado_p02":"ambiguo","estado":"resolvido","valor":56.0,"motivo":"equacao","linha":22,"evidencia":"60 - 4 = 56"}
+{"indice":162,"posicao":7,"estado_p02":"ambiguo","estado":"resolvido","valor":28.8,"motivo":"quantidade","linha":19,"evidencia":"seria de $28.80"}
+{"indice":162,"posicao":9,"estado_p02":"ambiguo","estado":"resolvido","valor":60.0,"motivo":"quantidade","linha":26,"evidencia":"aproximadamente $60"}
+{"indice":162,"posicao":13,"estado_p02":"ambiguo","estado":"resolvido","valor":158.1,"motivo":"quantidade","linha":17,"evidencia":"cerca de $158.10"}
+{"indice":162,"posicao":14,"estado_p02":"ambiguo","estado":"resolvido","valor":28.8,"motivo":"quantidade","linha":21,"evidencia":"seria de R$28,80"}
+{"indice":162,"posicao":15,"estado_p02":"ambiguo","estado":"resolvido","valor":92.0,"motivo":"quantidade","linha":34,"evidencia":"seria de $92"}
+{"indice":162,"posicao":16,"estado_p02":"ambiguo","estado":"resolvido","valor":92.0,"motivo":"quantidade","linha":25,"evidencia":"seria de 92 dólares"}
+{"indice":1160,"posicao":5,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"truncado_ou_inacabado","linha":31,"evidencia":"Taxas do domingo + Taxas dos dias úteis da semana analisada = Total"}
+{"indice":1160,"posicao":10,"estado_p02":"ambiguo","estado":"resolvido","valor":425.0,"motivo":"conclusao","linha":19,"evidencia":"425 reports foram recebidos"}
+{"indice":1160,"posicao":12,"estado_p02":"ambiguo","estado":"invalido","valor":null,"motivo":"truncado_ou_inacabado","linha":22,"evidencia":"- 2375 - 1907 + 2136 = 2375 - 2460 + 2136 = 2375 - 2460 + 2136 = 2375 - 2460 + 2136 = 2375 - 2460 + 2136 = 2375 - 2460 + 213"}
+{"indice":1160,"posicao":16,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"recusa_ou_conclusao_sem_quantidade","linha":19,"evidencia":"rtanto, há um erro nos dados fornecidos pelo IRS. Não é possível determinar quantos reportes foram recebidos na terça-feira sem mais informações sobre quaisquer outros dias do mês."}
+{"indice":707,"posicao":15,"estado_p02":"ambiguo","estado":"resolvido","valor":32.0,"motivo":"conclusao","linha":19,"evidencia":"Resposta final: 32%"}
+{"indice":707,"posicao":16,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"escalas_alternativas","linha":10,"evidencia":"Resposta final: 0.8 ou 80% da água do Rio Colorado é usada pela cidade para fins não industriais."}
+{"indice":733,"posicao":2,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"escalas_alternativas","linha":18,"evidencia":"Resposta final: Cada irmão recebeu $6.67 (ou $6 2/3)."}
+{"indice":794,"posicao":5,"estado_p02":"ambiguo","estado":"resolvido","valor":32.0,"motivo":"equacao","linha":18,"evidencia":"= 32."}
+{"indice":612,"posicao":13,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"escalas_alternativas","linha":25,"evidencia":"Resposta final: O total de carne consumida pelo time foi 30 onças ou aproximadamente 1,875 libras."}
+{"indice":1311,"posicao":6,"estado_p02":"ambiguo","estado":"resolvido","valor":618.0,"motivo":"equacao","linha":8,"evidencia":"206 * 3 = R$618"}
+{"indice":616,"posicao":1,"estado_p02":"ambiguo","estado":"resolvido","valor":10.0,"motivo":"quantidade","linha":12,"evidencia":"10 inches após 3 semanas"}
+{"indice":616,"posicao":4,"estado_p02":"ambiguo","estado":"resolvido","valor":10.0,"motivo":"quantidade","linha":7,"evidencia":"10 polegadas após 3 semanas"}
+{"indice":616,"posicao":7,"estado_p02":"ambiguo","estado":"resolvido","valor":10.0,"motivo":"quantidade","linha":13,"evidencia":"10 polegadas após 3 semanas"}
+{"indice":616,"posicao":9,"estado_p02":"ambiguo","estado":"resolvido","valor":10.0,"motivo":"quantidade","linha":9,"evidencia":"altura do arvoredo foi de 10 inches"}
+{"indice":616,"posicao":10,"estado_p02":"ambiguo","estado":"resolvido","valor":10.0,"motivo":"quantidade","linha":12,"evidencia":"mede 10 inches"}
+{"indice":616,"posicao":12,"estado_p02":"ambiguo","estado":"resolvido","valor":10.0,"motivo":"quantidade","linha":12,"evidencia":"10 inches alto"}
+{"indice":668,"posicao":3,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"truncado_ou_inacabado","linha":33,"evidencia":"- Número de empregados que são gerentes e não gerenciam todo o negócio:"}
+{"indice":1284,"posicao":14,"estado_p02":"sem_valor","estado":"resolvido","valor":0.0,"motivo":"zero","linha":11,"evidencia":"Nenhum(a) criança está seguindo"}
+{"indice":39,"posicao":1,"estado_p02":"sem_valor","estado":"resolvido","valor":45.0,"motivo":"unidade_colada","linha":35,"evidencia":"45miles"}
+{"indice":39,"posicao":2,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"truncado_ou_inacabado","linha":17,"evidencia":"\\[ \\text{Distância} = \\text{Velocidade} \\"}
+{"indice":39,"posicao":8,"estado_p02":"ambiguo","estado":"resolvido","valor":8.143,"motivo":"notacao","linha":13,"evidencia":"45/7 = 6.429"}
+{"indice":814,"posicao":6,"estado_p02":"ambiguo","estado":"resolvido","valor":0.5,"motivo":"fracao","linha":28,"evidencia":"1/2 dólares"}
+{"indice":516,"posicao":1,"estado_p02":"ambiguo","estado":"resolvido","valor":375.0,"motivo":"quantidade","linha":15,"evidencia":"Joe jogou 375 punches"}
+{"indice":516,"posicao":3,"estado_p02":"ambiguo","estado":"resolvido","valor":22500.0,"motivo":"notacao","linha":8,"evidencia":"900 segundos = 22,500"}
+{"indice":516,"posicao":5,"estado_p02":"ambiguo","estado":"resolvido","valor":450.0,"motivo":"quantidade","linha":11,"evidencia":"Joe fez 450 punchs"}
+{"indice":783,"posicao":1,"estado_p02":"ambiguo","estado":"invalido","valor":null,"motivo":"truncado_ou_inacabado","linha":40,"evidencia":"tre o total de peixes adicionais (10) e o número de peixes brancos (3.33) seria exatamente 6.67 peixes vermelhos. No entanto, isso não parece ser possível devido à combinação de pe"}
+{"indice":783,"posicao":5,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"truncado_ou_inacabado","linha":39,"evidencia":"Total originais:"}
+{"indice":783,"posicao":8,"estado_p02":"sem_valor","estado":"resolvido","valor":0.0,"motivo":"zero","linha":38,"evidencia":"Bob não comprou nenhum fish"}
+{"indice":783,"posicao":11,"estado_p02":"ambiguo","estado":"invalido","valor":null,"motivo":"truncado_ou_inacabado","linha":45,"evidencia":"- Brancos: 4 + 17 = 2"}
+{"indice":783,"posicao":14,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"recusa_ou_conclusao_sem_quantidade","linha":39,"evidencia":"Resposta Final: O problema apresenta um cenário hipotético pois a equação resultante é inviável sem mais detalhes. Portanto, não posso dar uma resposta específica neste caso."}
+{"indice":600,"posicao":2,"estado_p02":"sem_valor","estado":"resolvido","valor":10.0,"motivo":"unidade_colada","linha":12,"evidencia":"10磅"}
+{"indice":74,"posicao":9,"estado_p02":"ambiguo","estado":"resolvido","valor":88.0,"motivo":"conclusao","linha":34,"evidencia":"Resposta final: $88"}
+{"indice":82,"posicao":1,"estado_p02":"sem_valor","estado":"resolvido","valor":623.0,"motivo":"unidade_colada","linha":21,"evidencia":"623磅"}
+{"indice":82,"posicao":2,"estado_p02":"sem_valor","estado":"resolvido","valor":623.0,"motivo":"unidade_colada","linha":19,"evidencia":"623磅"}
+{"indice":82,"posicao":3,"estado_p02":"sem_valor","estado":"resolvido","valor":623.0,"motivo":"unidade_colada","linha":15,"evidencia":"623磅"}
+{"indice":82,"posicao":5,"estado_p02":"sem_valor","estado":"resolvido","valor":623.0,"motivo":"unidade_colada","linha":24,"evidencia":"623磅"}
+{"indice":82,"posicao":8,"estado_p02":"sem_valor","estado":"resolvido","valor":623.0,"motivo":"unidade_colada","linha":21,"evidencia":"623磅"}
+{"indice":82,"posicao":11,"estado_p02":"sem_valor","estado":"resolvido","valor":623.0,"motivo":"unidade_colada","linha":15,"evidencia":"623磅"}
+{"indice":82,"posicao":12,"estado_p02":"sem_valor","estado":"resolvido","valor":623.0,"motivo":"unidade_colada","linha":20,"evidencia":"623磅"}
+{"indice":1083,"posicao":2,"estado_p02":"sem_valor","estado":"resolvido","valor":0.0,"motivo":"zero","linha":22,"evidencia":"Nenhum dinheiro foi economizado"}
+{"indice":1083,"posicao":16,"estado_p02":"sem_valor","estado":"resolvido","valor":0.0,"motivo":"zero","linha":27,"evidencia":"Nenhum dinheiro foi gasto ou economizado"}
+{"indice":1191,"posicao":6,"estado_p02":"ambiguo","estado":"resolvido","valor":60.0,"motivo":"conclusao","linha":22,"evidencia":"o valor total é 60 dólares"}
+{"indice":1017,"posicao":2,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"recusa_ou_conclusao_sem_quantidade","linha":43,"evidencia":"der corretamente ao seu pedido. O problema apresentado parece estar incorreto, pois a soma das fotos nos três álbuns dedicados às selfies não pode ser maior do que as fotos totais."}
+{"indice":1017,"posicao":5,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"multiplos_sem_preferencia","linha":30,"evidencia":"Resposta final: Olivia tinha 27 fotos de portraítes e 45 fotos de selfies só."}
+{"indice":1017,"posicao":7,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"recusa_ou_conclusao_sem_quantidade","linha":28,"evidencia":"Por favor, verifique a informação fornecida e tente novamente. Se você tiver mais detalhes sobre o problema, posso tentar ajudar melhor."}
+{"indice":1017,"posicao":9,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"multiplos_sem_preferencia","linha":42,"evidencia":"Olivia tem 2 portfolios só e 9 portretos e selfies juntos."}
+{"indice":1017,"posicao":15,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"multiplos_sem_preferencia","linha":23,"evidencia":"Resposta final: Olivia tem 18 portrais e 45 selfies."}
+{"indice":163,"posicao":4,"estado_p02":"ambiguo","estado":"resolvido","valor":50.0,"motivo":"equacao","linha":16,"evidencia":"= $50"}
+{"indice":238,"posicao":11,"estado_p02":"ambiguo","estado":"resolvido","valor":68.0,"motivo":"quantidade","linha":11,"evidencia":"é 68 anos"}
+{"indice":854,"posicao":4,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"recusa_ou_conclusao_sem_quantidade","linha":20,"evidencia":"Sem mais informações sobre X, não é possível fornecer um número específico para o total de casas construídas."}
+{"indice":955,"posicao":6,"estado_p02":"ambiguo","estado":"resolvido","valor":500.0,"motivo":"quantidade","linha":31,"evidencia":"500 leitos não ocupados"}
+{"indice":1015,"posicao":1,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"multiplos_sem_preferencia","linha":18,"evidencia":"leto e obteve um pedaço extra, totalizando 7 partes da quantidade original de pacotes. Portanto, se considerarmos apenas o número de pacotes completos, cada amiga recebeu 1 pacote."}
+{"indice":1015,"posicao":8,"estado_p02":"ambiguo","estado":"resolvido","valor":78.0,"motivo":"equacao","linha":23,"evidencia":"780/10 = 78 sementes"}
+{"indice":249,"posicao":1,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"recusa_ou_conclusao_sem_quantidade","linha":28,"evidencia":"Resposta final: Sue consumiu menos calorias que sua irmã."}
+{"indice":249,"posicao":2,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"truncado_ou_inacabado","linha":43,"evidencia":"Pass"}
+{"indice":249,"posicao":3,"estado_p02":"ambiguo","estado":"resolvido","valor":39200.0,"motivo":"conclusao","linha":42,"evidencia":"39200"}
+{"indice":249,"posicao":12,"estado_p02":"ambiguo","estado":"resolvido","valor":16000.0,"motivo":"notacao","linha":20,"evidencia":"150 * 200 = 30.000"}
+{"indice":249,"posicao":15,"estado_p02":"ambiguo","estado":"resolvido","valor":4400.0,"motivo":"conclusao","linha":41,"evidencia":"Sue consumiu 4400 mais calorias"}
+{"indice":249,"posicao":16,"estado_p02":"ambiguo","estado":"resolvido","valor":88000.0,"motivo":"notacao","linha":12,"evidencia":"62 * 200 = 124,000"}
+{"indice":991,"posicao":5,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"recusa_ou_conclusao_sem_quantidade","linha":22,"evidencia":"isto o Cometa devido aos erros nas informações fornecidas no enunciado. O número obtido é negativo, indicando um erro no problema proposto ou uma interpretação incorreta dos dados."}
+{"indice":1126,"posicao":6,"estado_p02":"ambiguo","estado":"resolvido","valor":50.0,"motivo":"quantidade","linha":15,"evidencia":"Alfie precisará de 50 dias"}
+{"indice":285,"posicao":6,"estado_p02":"ambiguo","estado":"resolvido","valor":21.0,"motivo":"quantidade","linha":13,"evidencia":"21 ano"}
+{"indice":285,"posicao":8,"estado_p02":"ambiguo","estado":"resolvido","valor":21.0,"motivo":"quantidade","linha":10,"evidencia":"21 ano"}
+{"indice":285,"posicao":9,"estado_p02":"ambiguo","estado":"resolvido","valor":21.0,"motivo":"quantidade","linha":16,"evidencia":"21 ano"}
+{"indice":285,"posicao":10,"estado_p02":"ambiguo","estado":"resolvido","valor":21.0,"motivo":"quantidade","linha":9,"evidencia":"21 ano"}
+{"indice":285,"posicao":12,"estado_p02":"ambiguo","estado":"resolvido","valor":21.0,"motivo":"quantidade","linha":9,"evidencia":"21 ano"}
+{"indice":285,"posicao":13,"estado_p02":"ambiguo","estado":"resolvido","valor":21.0,"motivo":"quantidade","linha":13,"evidencia":"21 ano"}
+{"indice":285,"posicao":16,"estado_p02":"ambiguo","estado":"resolvido","valor":21.0,"motivo":"quantidade","linha":14,"evidencia":"21 ano"}
+{"indice":325,"posicao":2,"estado_p02":"ambiguo","estado":"resolvido","valor":176000.0,"motivo":"notacao","linha":15,"evidencia":"40 * $2400 = $96,000"}
+{"indice":325,"posicao":3,"estado_p02":"ambiguo","estado":"resolvido","valor":224000.0,"motivo":"notacao","linha":25,"evidencia":"60 \\text{ programadores} \\times $2400 = $144,000"}
+{"indice":325,"posicao":4,"estado_p02":"ambiguo","estado":"resolvido","valor":224000.0,"motivo":"notacao","linha":11,"evidencia":"40 * R$2000 = R$80.000"}
+{"indice":325,"posicao":7,"estado_p02":"ambiguo","estado":"resolvido","valor":224000.0,"motivo":"notacao","linha":16,"evidencia":"40 * $2000 = $80,000"}
+{"indice":325,"posicao":8,"estado_p02":"ambiguo","estado":"resolvido","valor":224000.0,"motivo":"notacao","linha":14,"evidencia":"40 * R$ 2000 = R$ 80.000"}
+{"indice":325,"posicao":9,"estado_p02":"ambiguo","estado":"resolvido","valor":176000.0,"motivo":"notacao","linha":22,"evidencia":"40 \\times 2400 = \\$96,000"}
+{"indice":325,"posicao":10,"estado_p02":"ambiguo","estado":"resolvido","valor":224000.0,"motivo":"notacao","linha":19,"evidencia":"60 * R$2400 = R$144,000"}
+{"indice":325,"posicao":11,"estado_p02":"ambiguo","estado":"resolvido","valor":224000.0,"motivo":"notacao","linha":10,"evidencia":"40 * $2000 = $80,000"}
+{"indice":325,"posicao":12,"estado_p02":"ambiguo","estado":"resolvido","valor":224000.0,"motivo":"notacao","linha":12,"evidencia":"60 * $2400 = $144.000"}
+{"indice":325,"posicao":14,"estado_p02":"ambiguo","estado":"resolvido","valor":224000.0,"motivo":"notacao","linha":10,"evidencia":"$2000 * 40 = $80,000"}
+{"indice":325,"posicao":15,"estado_p02":"ambiguo","estado":"resolvido","valor":224000.0,"motivo":"notacao","linha":14,"evidencia":"40 x $2000 = $80.000"}
+{"indice":969,"posicao":15,"estado_p02":"ambiguo","estado":"resolvido","valor":1200.0,"motivo":"notacao","linha":20,"evidencia":"$600 + $600"}
+{"indice":1252,"posicao":5,"estado_p02":"ambiguo","estado":"resolvido","valor":37.0,"motivo":"conclusao","linha":16,"evidencia":"= 37"}
+{"indice":830,"posicao":3,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"escalas_alternativas","linha":20,"evidencia":"Portanto, a resposta final é: 840 minutos ou 14 horas e 20 minutos."}
+{"indice":830,"posicao":9,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"escalas_alternativas","linha":23,"evidencia":"Portanto, Britany dedica **840 minutos** ou **14 horas** aos seus vídeos do TikTok em um mês com quatro semanas."}
+{"indice":1067,"posicao":1,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"escalas_alternativas","linha":28,"evidencia":"Resposta final: 24500 centavos ou 245 dólares."}
+{"indice":469,"posicao":13,"estado_p02":"ambiguo","estado":"resolvido","valor":5.0,"motivo":"quantidade","linha":13,"evidencia":"no mínimo 5 panos"}
+{"indice":1217,"posicao":16,"estado_p02":"ambiguo","estado":"resolvido","valor":25.0,"motivo":"quantidade","linha":21,"evidencia":"Pauline gastou $25"}
+{"indice":630,"posicao":2,"estado_p02":"ambiguo","estado":"resolvido","valor":10.0,"motivo":"quantidade","linha":24,"evidencia":"temos 10 homens"}
+{"indice":630,"posicao":16,"estado_p02":"ambiguo","estado":"resolvido","valor":10.0,"motivo":"quantidade","linha":13,"evidencia":"10 homens podem"}
+{"indice":1222,"posicao":14,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"escalas_alternativas","linha":17,"evidencia":"Resposta final: Luke deve comprar 350 polegadas (ou seja, 28 metros) de tecido para as novas cortinas."}
+{"indice":52,"posicao":6,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"truncado_ou_inacabado","linha":39,"evidencia":"Ou"}
+{"indice":52,"posicao":11,"estado_p02":"sem_valor","estado":"resolvido","valor":0.0,"motivo":"zero","linha":14,"evidencia":"Não há nada que Uriah precise remover"}
+{"indice":52,"posicao":13,"estado_p02":"sem_valor","estado":"resolvido","valor":0.0,"motivo":"zero","linha":28,"evidencia":"Nenhum livro adicional precisa ser removido"}
+{"indice":52,"posicao":15,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"truncado_ou_inacabado","linha":49,"evidencia":"Número de"}
+{"indice":1068,"posicao":3,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"recusa_ou_conclusao_sem_quantidade","linha":22,"evidencia":"Por favor, forneça mais detalhes para que eu possa ajudá-lo a responder corretamente à sua pergunta."}
+{"indice":1068,"posicao":14,"estado_p02":"ambiguo","estado":"resolvido","valor":24.0,"motivo":"equacao","linha":17,"evidencia":"6 x 4 = 24"}
+{"indice":402,"posicao":8,"estado_p02":"ambiguo","estado":"resolvido","valor":2.0,"motivo":"conclusao","linha":13,"evidencia":"Mark terá que comprar 2 mais"}
+{"indice":1038,"posicao":15,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"escalas_alternativas","linha":19,"evidencia":"Resposta final: 2 anos e 8 meses"}
+{"indice":279,"posicao":13,"estado_p02":"ambiguo","estado":"invalido","valor":null,"motivo":"truncado_ou_inacabado","linha":45,"evidencia":"Ruby em 9 anos = 6 * (x + 9) +"}
+{"indice":1031,"posicao":2,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"recusa_ou_conclusao_sem_quantidade","linha":24,"evidencia":"Se houver alguma outra informação adicional ou se você quiser assumir um número específico de graduandos, por favor, me informe e farei o cálculo adequado."}
+{"indice":1031,"posicao":10,"estado_p02":"ambiguo","estado":"resolvido","valor":5.0,"motivo":"equacao","linha":17,"evidencia":"≈ 5.00 tickets"}
+{"indice":1031,"posicao":13,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"resposta_condicional","linha":29,"evidencia":"Portanto, cada graduado receberia aproximadamente 9.5 lugares restantes."}
+{"indice":1047,"posicao":5,"estado_p02":"ambiguo","estado":"resolvido","valor":10.0,"motivo":"conclusao","linha":25,"evidencia":"a resposta é 10"}
+{"indice":1047,"posicao":11,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"recusa_ou_conclusao_sem_quantidade","linha":37,"evidencia":"Verifiquei a questão novamente, parece haver alguma confusão ou erro na informação dada, pois não há forma de resolver esta situação com números inteiros."}
+{"indice":304,"posicao":9,"estado_p02":"ambiguo","estado":"resolvido","valor":2300.0,"motivo":"notacao","linha":12,"evidencia":"R$ 10/hora x 200 horas = R$ 2.000"}
+{"indice":1249,"posicao":1,"estado_p02":"ambiguo","estado":"resolvido","valor":36.0,"motivo":"equacao","linha":14,"evidencia":"= 36 itens totais"}
+{"indice":1249,"posicao":8,"estado_p02":"ambiguo","estado":"resolvido","valor":60.0,"motivo":"equacao","linha":30,"evidencia":"= 60 itens em total"}
+{"indice":1249,"posicao":9,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"truncado_ou_inacabado","linha":30,"evidencia":"Portanto, o total de candelabros é a soma dos candel"}
+{"indice":1249,"posicao":11,"estado_p02":"ambiguo","estado":"resolvido","valor":84.0,"motivo":"equacao","linha":23,"evidencia":"= 84 itens"}
+{"indice":1249,"posicao":12,"estado_p02":"ambiguo","estado":"resolvido","valor":100.0,"motivo":"conclusao","linha":47,"evidencia":"100 cera e luzes"}
+{"indice":1249,"posicao":13,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"multiplos_sem_preferencia","linha":37,"evidencia":"O total de candelas e flashlights que Brianna usa é 16 candelas e 24 flashlights."}
+{"indice":1249,"posicao":16,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"recusa_ou_conclusao_sem_quantidade","linha":17,"evidencia":"Sem esta informação, é impossível calcular o total de luminárias. Se você puder fornecer a quantidade de lâmpadas de emergência disponíveis, posso ajudar a completar este cálculo."}
+{"indice":1099,"posicao":15,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"escalas_alternativas","linha":29,"evidencia":"Resposta final: 0.2 minutos ou 12 segundos."}
+{"indice":154,"posicao":2,"estado_p02":"ambiguo","estado":"resolvido","valor":288.0,"motivo":"conclusao","linha":33,"evidencia":"**288 horas**"}
+{"indice":154,"posicao":4,"estado_p02":"sem_valor","estado":"resolvido","valor":272.0,"motivo":"unidade_colada","linha":21,"evidencia":"272h"}
+{"indice":154,"posicao":9,"estado_p02":"ambiguo","estado":"resolvido","valor":288.0,"motivo":"quantidade","linha":22,"evidencia":"Kimo irá dedicar 288 horas"}
+{"indice":154,"posicao":14,"estado_p02":"ambiguo","estado":"resolvido","valor":3072.0,"motivo":"conclusao","linha":39,"evidencia":"**3072 horas**"}
+{"indice":709,"posicao":3,"estado_p02":"ambiguo","estado":"resolvido","valor":3000.0,"motivo":"quantidade","linha":24,"evidencia":"**3000 quartos**"}
+{"indice":804,"posicao":12,"estado_p02":"ambiguo","estado":"resolvido","valor":20.0,"motivo":"quantidade","linha":18,"evidencia":"será de 20 milhas"}
+{"indice":143,"posicao":6,"estado_p02":"ambiguo","estado":"resolvido","valor":12.705,"motivo":"notacao","linha":16,"evidencia":"0,05 * $12,10 = $0,605"}
+{"indice":773,"posicao":11,"estado_p02":"ambiguo","estado":"resolvido","valor":10.0,"motivo":"conclusao","linha":21,"evidencia":"Anthony guardou 10 pedaços."}
+{"indice":773,"posicao":13,"estado_p02":"ambiguo","estado":"resolvido","valor":10.0,"motivo":"conclusao","linha":21,"evidencia":"Anthony teve 10 pencils"}
+{"indice":773,"posicao":16,"estado_p02":"ambiguo","estado":"resolvido","valor":10.0,"motivo":"quantidade","linha":21,"evidencia":"Anthony mantém 10"}
+{"indice":504,"posicao":13,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"multiplos_sem_preferencia","linha":24,"evidencia":"Resposta final: Laranja - $2.50, Maçã - $1"}
+{"indice":258,"posicao":3,"estado_p02":"ambiguo","estado":"resolvido","valor":2.04,"motivo":"moeda_composta","linha":30,"evidencia":"2 reais e 4 centavos"}
+{"indice":111,"posicao":3,"estado_p02":"ambiguo","estado":"resolvido","valor":14400.0,"motivo":"quantidade","linha":25,"evidencia":"era de 14400 litros"}
+{"indice":111,"posicao":4,"estado_p02":"ambiguo","estado":"invalido","valor":null,"motivo":"truncado_ou_inacabado","linha":30,"evidencia":"\\[ \\text{Quantidade de água} = 2\\,litros/10\\,metros \\times 84\\,metros ="}
+{"indice":534,"posicao":5,"estado_p02":"ambiguo","estado":"resolvido","valor":30.0,"motivo":"equacao","linha":15,"evidencia":"300/10 = 30 peixes"}
+{"indice":1125,"posicao":9,"estado_p02":"ambiguo","estado":"resolvido","valor":1440.0,"motivo":"quantidade","linha":29,"evidencia":"fazer 1440 pequenos pacotes"}
+{"indice":1125,"posicao":13,"estado_p02":"ambiguo","estado":"resolvido","valor":90.0,"motivo":"quantidade","linha":13,"evidencia":"fazer 90 pequenos pacotes"}
+{"indice":873,"posicao":6,"estado_p02":"ambiguo","estado":"resolvido","valor":12.0,"motivo":"equacao","linha":10,"evidencia":"= $12.00 de dinheiro"}
+{"indice":873,"posicao":7,"estado_p02":"ambiguo","estado":"resolvido","valor":12.0,"motivo":"quantidade","linha":15,"evidencia":"terá $12.00"}
+{"indice":873,"posicao":9,"estado_p02":"ambiguo","estado":"resolvido","valor":12.0,"motivo":"quantidade","linha":17,"evidencia":"terá $12.00"}
+{"indice":873,"posicao":12,"estado_p02":"ambiguo","estado":"resolvido","valor":12.0,"motivo":"quantidade","linha":16,"evidencia":"terá $12.00"}
+{"indice":935,"posicao":1,"estado_p02":"ambiguo","estado":"resolvido","valor":777600.0,"motivo":"notacao","linha":21,"evidencia":"$3,110,400 - $2,332,800 = $777,600"}
+{"indice":935,"posicao":2,"estado_p02":"ambiguo","estado":"resolvido","valor":64800.0,"motivo":"quantidade","linha":21,"evidencia":"mais $64800 em lucro"}
+{"indice":935,"posicao":3,"estado_p02":"ambiguo","estado":"resolvido","valor":64800.0,"motivo":"notacao","linha":16,"evidencia":"$259200 - $194400 = $64800"}
+{"indice":935,"posicao":5,"estado_p02":"ambiguo","estado":"resolvido","valor":64800.0,"motivo":"quantidade","linha":49,"evidencia":"adicional de $64800"}
+{"indice":935,"posicao":6,"estado_p02":"ambiguo","estado":"resolvido","valor":10800.0,"motivo":"notacao","linha":14,"evidencia":"43200 widgets - 32400 widgets = 10800"}
+{"indice":935,"posicao":8,"estado_p02":"ambiguo","estado":"resolvido","valor":64800.0,"motivo":"notacao","linha":14,"evidencia":"$259200 - $194400 = $64800"}
+{"indice":935,"posicao":9,"estado_p02":"ambiguo","estado":"resolvido","valor":64800.0,"motivo":"quantidade","linha":20,"evidencia":"ganhar $64800"}
+{"indice":935,"posicao":11,"estado_p02":"ambiguo","estado":"resolvido","valor":64800.0,"motivo":"quantidade","linha":23,"evidencia":"comprar mais $64800"}
+{"indice":935,"posicao":12,"estado_p02":"ambiguo","estado":"resolvido","valor":64800.0,"motivo":"quantidade","linha":22,"evidencia":"R$ 64800 mais dinheiro"}
+{"indice":935,"posicao":13,"estado_p02":"ambiguo","estado":"resolvido","valor":67200.0,"motivo":"notacao","linha":14,"evidencia":"$261600 - $194400 = $67200"}
+{"indice":935,"posicao":14,"estado_p02":"ambiguo","estado":"resolvido","valor":64800.0,"motivo":"notacao","linha":19,"evidencia":"32.400 widgets * $6/widget = $194.400"}
+{"indice":750,"posicao":9,"estado_p02":"ambiguo","estado":"invalido","valor":null,"motivo":"truncado_ou_inacabado","linha":36,"evidencia":"- 80 horas - 10"}
+{"indice":750,"posicao":12,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"truncado_ou_inacabado","linha":40,"evidencia":"-"}
+{"indice":750,"posicao":15,"estado_p02":"ambiguo","estado":"invalido","valor":null,"motivo":"truncado_ou_inacabado","linha":38,"evidencia":"Total estimado: 1.800 +"}
+{"indice":123,"posicao":4,"estado_p02":"ambiguo","estado":"resolvido","valor":50.0,"motivo":"quantidade","linha":16,"evidencia":"total de 50 milhas"}
+{"indice":123,"posicao":7,"estado_p02":"ambiguo","estado":"resolvido","valor":50.0,"motivo":"quantidade","linha":18,"evidencia":"total de 50 milhas"}
+{"indice":123,"posicao":11,"estado_p02":"ambiguo","estado":"resolvido","valor":50.0,"motivo":"quantidade","linha":24,"evidencia":"percorrer 50 milhas"}
+{"indice":1046,"posicao":1,"estado_p02":"ambiguo","estado":"resolvido","valor":7.875,"motivo":"notacao","linha":9,"evidencia":"63/8 = 7,875"}
+{"indice":1046,"posicao":2,"estado_p02":"ambiguo","estado":"resolvido","valor":2.25,"motivo":"quantidade","linha":21,"evidencia":"2,25 horas diárias"}
+{"indice":1046,"posicao":11,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"notacao_inconclusiva","linha":20,"evidencia":"dando com números decimais. Se precisar de uma resposta mais precisa ou exata, seria necessário usar uma calculadora ou software matemático capaz de processar tais grandes números."}
+{"indice":1046,"posicao":16,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"notacao_inconclusiva","linha":28,"evidencia":"Resposta final: 141,750 horas"}
+{"indice":964,"posicao":14,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"recusa_ou_conclusao_sem_quantidade","linha":33,"evidencia":"Resposta Final: Não há uma resposta finita neste problema dado apenas os dados fornecidos."}
+{"indice":1221,"posicao":2,"estado_p02":"ambiguo","estado":"resolvido","valor":1280.0,"motivo":"quantidade","linha":34,"evidencia":"**1280 gotas**"}
+{"indice":1221,"posicao":4,"estado_p02":"ambiguo","estado":"resolvido","valor":10.0,"motivo":"quantidade","linha":19,"evidencia":"10 colheres de sopa"}
+{"indice":1221,"posicao":5,"estado_p02":"ambiguo","estado":"resolvido","valor":10.0,"motivo":"quantidade","linha":9,"evidencia":"10 tabelas"}
+{"indice":1221,"posicao":10,"estado_p02":"ambiguo","estado":"resolvido","valor":160.0,"motivo":"quantidade","linha":19,"evidencia":"160 tabelas"}
+{"indice":1221,"posicao":14,"estado_p02":"ambiguo","estado":"resolvido","valor":10.0,"motivo":"quantidade","linha":14,"evidencia":"teremos que Aiden precisará de 10 colheres"}
+{"indice":1221,"posicao":16,"estado_p02":"ambiguo","estado":"resolvido","valor":128.0,"motivo":"quantidade","linha":29,"evidencia":"128 litros"}
+{"indice":843,"posicao":10,"estado_p02":"ambiguo","estado":"resolvido","valor":21.0,"motivo":"conclusao","linha":32,"evidencia":"depois das compras é: 21 dólares"}
+{"indice":923,"posicao":1,"estado_p02":"ambiguo","estado":"resolvido","valor":9.0,"motivo":"conclusao","linha":23,"evidencia":"existem 9 copos de melancia em cada fila"}
+{"indice":923,"posicao":2,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"recusa_ou_conclusao_sem_quantidade","linha":27,"evidencia":" há algo errado no problema ou nas informações fornecidas. Não conseguimos determinar quantos cupens de menta existem em cada linha sem mais detalhes ou ajustes na informação dada."}
+{"indice":923,"posicao":5,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"recusa_ou_conclusao_sem_quantidade","linha":23,"evidencia":", pois não pode haver menos de zero cupes. Isso sugere que há um erro ou uma informação incorreta no problema fornecido. Não podemos resolver este problema com os dados fornecidos."}
+{"indice":923,"posicao":13,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"multiplos_sem_preferencia","linha":23,"evidencia":"Resposta Final: As filas devem conter 4 chá chamomêlio e 5 chá menta, cada uma."}
+{"indice":818,"posicao":5,"estado_p02":"ambiguo","estado":"resolvido","valor":48.0,"motivo":"quantidade","linha":19,"evidencia":"Joe restará com 48 carros"}
+{"indice":818,"posicao":9,"estado_p02":"sem_valor","estado":"resolvido","valor":0.0,"motivo":"zero","linha":15,"evidencia":"permanece sem nenhum carro"}
+{"indice":1235,"posicao":5,"estado_p02":"ambiguo","estado":"resolvido","valor":15.0,"motivo":"revisao_explicita","linha":32,"evidencia":"Resposta final: Michael tem coberto 15%"}
+{"indice":423,"posicao":6,"estado_p02":"sem_valor","estado":"ambiguo","valor":null,"motivo":"multiplos_sem_preferencia","linha":26,"evidencia":"Portanto, o resultado final é que os vestidos roupões têm o mesmo valor inicial que os vestidos tachados."}
+{"indice":423,"posicao":14,"estado_p02":"sem_valor","estado":"resolvido","valor":6.0,"motivo":"conclusao","linha":45,"evidencia":"Cole economizou $6 no total"}
+{"indice":409,"posicao":1,"estado_p02":"ambiguo","estado":"resolvido","valor":42000.0,"motivo":"notacao","linha":17,"evidencia":"40 x $600 = $24,000"}
+{"indice":409,"posicao":3,"estado_p02":"ambiguo","estado":"resolvido","valor":258000.0,"motivo":"notacao","linha":25,"evidencia":"450 \\times 40"}
+{"indice":409,"posicao":4,"estado_p02":"ambiguo","estado":"resolvido","valor":180000.0,"motivo":"notacao","linha":11,"evidencia":"40 funcionários * $15/hora * 160 horas/mês = $96,000"}
+{"indice":409,"posicao":5,"estado_p02":"ambiguo","estado":"resolvido","valor":93000.0,"motivo":"notacao","linha":14,"evidencia":"6,000 horas * $15/hora = $90,000"}
+{"indice":409,"posicao":6,"estado_p02":"ambiguo","estado":"resolvido","valor":42000.0,"motivo":"notacao","linha":19,"evidencia":"40 \\text{ horas} = \\$18,000"}
+{"indice":409,"posicao":9,"estado_p02":"sem_valor","estado":"resolvido","valor":42000.0,"motivo":"notacao","linha":39,"evidencia":"\\$24,000 + \\$18,000 = \\$42,000"}
+{"indice":409,"posicao":11,"estado_p02":"ambiguo","estado":"resolvido","valor":168000.0,"motivo":"notacao","linha":15,"evidencia":"4 semanas/mês = $96,000"}
+{"indice":409,"posicao":12,"estado_p02":"ambiguo","estado":"resolvido","valor":18750.0,"motivo":"notacao","linha":31,"evidencia":"\\$18,000 + \\$750 = \\$18,750"}
+{"indice":409,"posicao":13,"estado_p02":"ambiguo","estado":"resolvido","valor":168000.0,"motivo":"notacao","linha":16,"evidencia":"40 empregados × $2400/mês = $96,000"}
+{"indice":409,"posicao":14,"estado_p02":"ambiguo","estado":"resolvido","valor":10500.0,"motivo":"notacao","linha":21,"evidencia":"\\$6000 + \\$4500 = \\$10500"}
+{"indice":409,"posicao":15,"estado_p02":"ambiguo","estado":"resolvido","valor":42000.0,"motivo":"notacao","linha":28,"evidencia":"$600 * 30 = $18,000"}
+{"indice":409,"posicao":16,"estado_p02":"ambiguo","estado":"resolvido","valor":42000.0,"motivo":"notacao","linha":37,"evidencia":"$24,000 + $18,000 = $42,000"}
+{"indice":883,"posicao":8,"estado_p02":"ambiguo","estado":"resolvido","valor":32.375,"motivo":"notacao","linha":18,"evidencia":"2x = 64.75"}
+{"indice":73,"posicao":1,"estado_p02":"ambiguo","estado":"resolvido","valor":255.0,"motivo":"conclusao","linha":27,"evidencia":"Isso corresponde à resposta anteriormente dada."}
+{"indice":73,"posicao":7,"estado_p02":"ambiguo","estado":"resolvido","valor":255.0,"motivo":"quantidade","linha":28,"evidencia":"Shiela pagará $255 por mês"}
+{"indice":73,"posicao":10,"estado_p02":"ambiguo","estado":"resolvido","valor":255.0,"motivo":"quantidade","linha":21,"evidencia":"Sheila pagará $255 cada mês"}
+{"indice":73,"posicao":12,"estado_p02":"ambiguo","estado":"resolvido","valor":265.0,"motivo":"quantidade","linha":31,"evidencia":"pagará $265 por mês"}
+{"indice":73,"posicao":14,"estado_p02":"ambiguo","estado":"resolvido","valor":85.0,"motivo":"conclusao","linha":20,"evidencia":"a resposta é: $85"}
+{"indice":1218,"posicao":8,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"escalas_alternativas","linha":23,"evidencia":"Portanto, resolvendo passo a passo, teremos que esperar **22 horas e 30 minutos** para todos os alunos tentarem o escape room."}
+{"indice":1218,"posicao":10,"estado_p02":"ambiguo","estado":"resolvido","valor":169.0,"motivo":"quantidade","linha":20,"evidencia":"**169 minutos** (ou"}
+{"indice":1218,"posicao":11,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"escalas_alternativas","linha":28,"evidencia":"Resposta final: 3 horas e 45 minutos"}
+{"indice":1218,"posicao":15,"estado_p02":"ambiguo","estado":"resolvido","valor":180.0,"motivo":"quantidade","linha":26,"evidencia":"**180 minutos**"}
+{"indice":404,"posicao":3,"estado_p02":"ambiguo","estado":"resolvido","valor":29.33,"motivo":"quantidade","linha":21,"evidencia":"29,33 lombadas, ou aproximadamente 29 quando"}
+{"indice":404,"posicao":4,"estado_p02":"ambiguo","estado":"resolvido","valor":29.33,"motivo":"conclusao","linha":29,"evidencia":"Média de pelos por zebra é aproximadamente 29,33"}
+{"indice":404,"posicao":12,"estado_p02":"ambiguo","estado":"resolvido","valor":35.0,"motivo":"equacao","linha":29,"evidencia":"= 35"}
+{"indice":175,"posicao":15,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"recusa_ou_conclusao_sem_quantidade","linha":30,"evidencia":"Resposta final: O problema apresentado não tem informações suficientes para calcular com precisão quanto Juan e Carlos gastaram nos lemons."}
+{"indice":926,"posicao":2,"estado_p02":"ambiguo","estado":"resolvido","valor":5.0,"motivo":"quantidade","linha":19,"evidencia":"Colby pode ver 5 filmes"}
+{"indice":926,"posicao":3,"estado_p02":"ambiguo","estado":"invalido","valor":null,"motivo":"truncado_ou_inacabado","linha":43,"evidencia":"11 dias úteis * 5 filmes/d"}
+{"indice":926,"posicao":4,"estado_p02":"ambiguo","estado":"resolvido","valor":0.0,"motivo":"zero","linha":48,"evidencia":"Colby não consegue comprar mais filmes"}
+{"indice":926,"posicao":5,"estado_p02":"ambiguo","estado":"resolvido","valor":12.0,"motivo":"quantidade","linha":31,"evidencia":"Colby pode assistir a 12 filmes"}
+{"indice":926,"posicao":7,"estado_p02":"ambiguo","estado":"resolvido","valor":6.0,"motivo":"equacao","linha":20,"evidencia":"13 - 7 = 6 filmes"}
+{"indice":926,"posicao":8,"estado_p02":"sem_valor","estado":"resolvido","valor":0.0,"motivo":"zero","linha":52,"evidencia":"Colby não consegue ver mais filmes"}
+{"indice":704,"posicao":15,"estado_p02":"ambiguo","estado":"resolvido","valor":50.0,"motivo":"quantidade","linha":15,"evidencia":"Gerald terá $50"}
+{"indice":704,"posicao":16,"estado_p02":"ambiguo","estado":"resolvido","valor":50.0,"motivo":"quantidade","linha":20,"evidencia":"Gerald tinha $50"}
+{"indice":772,"posicao":2,"estado_p02":"ambiguo","estado":"invalido","valor":null,"motivo":"recusa_ou_conclusao_sem_quantidade","linha":12,"evidencia":"sível ler 3 horas em uma semana de 12 horas. Poderia você verificar novamente os detalhes do problema? Se tiver mais informações, ficarei feliz em ajudá-lo a resolver corretamente."}
+{"indice":772,"posicao":3,"estado_p02":"ambiguo","estado":"invalido","valor":null,"motivo":"truncado_ou_inacabado","linha":33,"evidencia":"Percentual de tempo dedicado ao futebol = 0,375 * 100"}
+{"indice":772,"posicao":10,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"escalas_alternativas","linha":14,"evidencia":"Resposta final: Tatiana gastará cerca de 2.67 horas ou aproximadamente 15% do seu domingo jogando futebol."}
+{"indice":153,"posicao":3,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"recusa_ou_conclusao_sem_quantidade","linha":13,"evidencia":"iro, pois não há como ter menos de zero fritas. O problema deve estar no cálculo anterior ou na informação fornecida. Por favor, verifique a informação fornecida e tente novamente."}
+{"indice":153,"posicao":11,"estado_p02":"ambiguo","estado":"resolvido","valor":23.0,"motivo":"equacao","linha":44,"evidencia":"= 23 fritas"}
+{"indice":153,"posicao":12,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"truncado_ou_inacabado","linha":45,"evidencia":"- Terceira vez:"}
+{"indice":803,"posicao":1,"estado_p02":"ambiguo","estado":"resolvido","valor":13.0,"motivo":"quantidade","linha":21,"evidencia":"Kris ainda precisa jogar 13 horas"}
+{"indice":803,"posicao":2,"estado_p02":"ambiguo","estado":"resolvido","valor":9.0,"motivo":"quantidade","linha":20,"evidencia":"Kris ainda precisa jogar 9 horas"}
+{"indice":803,"posicao":3,"estado_p02":"ambiguo","estado":"resolvido","valor":9.0,"motivo":"quantidade","linha":17,"evidencia":"Kris ainda precisa jogar 9 horas"}
+{"indice":803,"posicao":7,"estado_p02":"ambiguo","estado":"resolvido","valor":9.0,"motivo":"quantidade","linha":23,"evidencia":"Kris ainda precisa jogar 9 horas"}
+{"indice":803,"posicao":8,"estado_p02":"ambiguo","estado":"resolvido","valor":15.0,"motivo":"quantidade","linha":15,"evidencia":"Kris precisa jogar mais 15 horas"}
+{"indice":803,"posicao":14,"estado_p02":"ambiguo","estado":"resolvido","valor":20.0,"motivo":"quantidade","linha":20,"evidencia":"Kris ainda precisa jogar 20 minutos"}
+{"indice":209,"posicao":1,"estado_p02":"ambiguo","estado":"resolvido","valor":59950.0,"motivo":"notacao","linha":19,"evidencia":"$1,438,800 / 24 = $59,950"}
+{"indice":209,"posicao":7,"estado_p02":"ambiguo","estado":"resolvido","valor":7800.0,"motivo":"conclusao","linha":26,"evidencia":"Resposta final: $7800"}
+{"indice":37,"posicao":1,"estado_p02":"ambiguo","estado":"invalido","valor":null,"motivo":"truncado_ou_inacabado","linha":8,"evidencia":"ego sets - $30 = 13 Lego sets - $30 = 13 Lego sets - $30 = 13 Lego sets - $30 = 13 Lego sets - $30 = 13 Lego sets - $30 = 13 Lego sets - $30 = 13 Lego sets - $30 = 13 Lego sets - $"}
+{"indice":37,"posicao":8,"estado_p02":"ambiguo","estado":"resolvido","valor":5.0,"motivo":"equacao","linha":15,"evidencia":"= 5 Lego sets restantes"}
+{"indice":37,"posicao":9,"estado_p02":"ambiguo","estado":"resolvido","valor":35.0,"motivo":"equacao","linha":33,"evidencia":"= $35"}
+{"indice":1084,"posicao":11,"estado_p02":"ambiguo","estado":"resolvido","valor":-20.0,"motivo":"quantidade","linha":23,"evidencia":"Harry fica com -20 metros"}
+{"indice":10,"posicao":15,"estado_p02":"sem_valor","estado":"invalido","valor":null,"motivo":"truncado_ou_inacabado","linha":32,"evidencia":"r qual foi esse número. No entanto, não há informações adicionais sobre ele neste problema. Portanto, vamos assumir que o download em 3º mês era igual ao número de downloads calcul"}
+{"indice":348,"posicao":2,"estado_p02":"ambiguo","estado":"resolvido","valor":10.0,"motivo":"conclusao","linha":25,"evidencia":"10%"}
+{"indice":348,"posicao":5,"estado_p02":"ambiguo","estado":"resolvido","valor":10.0,"motivo":"conclusao","linha":27,"evidencia":"Percentual: 10%"}
+{"indice":348,"posicao":13,"estado_p02":"sem_valor","estado":"resolvido","valor":0.0,"motivo":"zero","linha":17,"evidencia":"A resposta é zero"}
+{"indice":348,"posicao":16,"estado_p02":"ambiguo","estado":"resolvido","valor":10.0,"motivo":"conclusao","linha":25,"evidencia":"Percentual de aumento: 10%"}
+{"indice":919,"posicao":14,"estado_p02":"ambiguo","estado":"resolvido","valor":-126.0,"motivo":"quantidade","linha":27,"evidencia":"lucro total da venda dos lollipops foi de $-126"}
+{"indice":199,"posicao":1,"estado_p02":"ambiguo","estado":"resolvido","valor":50.0,"motivo":"quantidade","linha":18,"evidencia":"$50$ cêntimos"}
+{"indice":199,"posicao":3,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"escalas_alternativas","linha":18,"evidencia":"Portanto, a resposta final é: 15000 centavos ou $15$ dólares."}
+{"indice":199,"posicao":7,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"escalas_alternativas","linha":22,"evidencia":"Resposta final: Mark fazendo seu trabalho por uma semana, ele ganha R$ 150, convertendo para centavos, isso equivale a 1500 centavos."}
+{"indice":199,"posicao":12,"estado_p02":"ambiguo","estado":"resolvido","valor":15.0,"motivo":"quantidade","linha":12,"evidencia":"ele ganha 15 centavos"}
+{"indice":185,"posicao":12,"estado_p02":"ambiguo","estado":"resolvido","valor":80.0,"motivo":"conclusao","linha":16,"evidencia":"juntos pegaram 80 maçãs"}
+{"indice":936,"posicao":2,"estado_p02":"ambiguo","estado":"resolvido","valor":6340.0,"motivo":"quantidade","linha":32,"evidencia":"economiza **6340 pesos**"}
+{"indice":936,"posicao":3,"estado_p02":"ambiguo","estado":"resolvido","valor":-1050.0,"motivo":"conclusao","linha":28,"evidencia":"Resposta final: -1050"}
+{"indice":936,"posicao":6,"estado_p02":"ambiguo","estado":"resolvido","valor":600.0,"motivo":"quantidade","linha":26,"evidencia":"economiza **600 pesos**"}
+{"indice":936,"posicao":7,"estado_p02":"ambiguo","estado":"resolvido","valor":420.0,"motivo":"quantidade","linha":32,"evidencia":"economizar **420 pesos**"}
+{"indice":936,"posicao":8,"estado_p02":"ambiguo","estado":"resolvido","valor":3440.0,"motivo":"quantidade","linha":21,"evidencia":"economizaria **3440 pesos**"}
+{"indice":936,"posicao":13,"estado_p02":"ambiguo","estado":"resolvido","valor":250.0,"motivo":"equacao","linha":18,"evidencia":"= 250 pesos"}
+{"indice":936,"posicao":14,"estado_p02":"ambiguo","estado":"resolvido","valor":36556.0,"motivo":"notacao","linha":18,"evidencia":"24 horas * 1600 = R$ 38,400"}
+{"indice":936,"posicao":15,"estado_p02":"ambiguo","estado":"resolvido","valor":10400.0,"motivo":"quantidade","linha":24,"evidencia":"economizaria 10400 pesos"}
+{"indice":689,"posicao":3,"estado_p02":"ambiguo","estado":"resolvido","valor":3.6,"motivo":"quantidade","linha":17,"evidencia":"será de $3.60"}
+{"indice":1063,"posicao":3,"estado_p02":"ambiguo","estado":"resolvido","valor":46.0,"motivo":"quantidade","linha":22,"evidencia":"aproximadamente 46 e-mails"}
+{"indice":1063,"posicao":10,"estado_p02":"ambiguo","estado":"resolvido","valor":320.0,"motivo":"quantidade","linha":12,"evidencia":"320 emails"}
+{"indice":1063,"posicao":13,"estado_p02":"ambiguo","estado":"resolvido","valor":320.0,"motivo":"quantidade","linha":10,"evidencia":"320 emails"}
+{"indice":572,"posicao":5,"estado_p02":"ambiguo","estado":"resolvido","valor":220.0,"motivo":"conclusao","linha":30,"evidencia":"Ford faltaria 220 rosas"}
+{"indice":97,"posicao":15,"estado_p02":"ambiguo","estado":"ambiguo","valor":null,"motivo":"notacao_inconclusiva","linha":21,"evidencia":"Resposta final: 1,088"}
+{"indice":448,"posicao":3,"estado_p02":"ambiguo","estado":"resolvido","valor":-26617.0,"motivo":"notacao","linha":7,"evidencia":"17 x $20 = $340"}
